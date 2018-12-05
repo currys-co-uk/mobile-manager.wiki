@@ -1,1 +1,1 @@
-Welcome to the mobile-manager wiki!
+Welcome to the MobileManager wiki!
