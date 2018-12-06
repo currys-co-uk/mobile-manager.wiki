@@ -53,6 +53,12 @@ _For this XCODE with command line tools is required._
 
 `npm install -g ios-deploy`
 
+If the command fails with following message:
+ `stderr: xcode-select: error: tool 'xcodebuild' requires Xcode, but active developer directory '/Library/Developer/CommandLineTools' is a command line tools instance`
+
+Use this command to fix it and run install again: 
+`sudo xcode-select -s /Applications/Xcode.app/Contents/Developer`
+
 ### Carthage
 https://github.com/Carthage/Carthage
 
