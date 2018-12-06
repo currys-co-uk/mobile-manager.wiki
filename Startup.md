@@ -3,7 +3,8 @@ The following manual should work for every supported environment (Mac, Linux, an
 
 1. Go to downloaded repository
 
-2. Go to ConfigFiles folder
+2. Go to ConfigFiles folder:
+`cd MobileManager/ConfigFiles/`
 
 3. Copy *.json.dist files to remove the ".dist" - these are the default configuration files. Check the configuration section to make any changes (https://github.com/xfoggi/MobileManager/wiki/Manager-Configuration).
 
