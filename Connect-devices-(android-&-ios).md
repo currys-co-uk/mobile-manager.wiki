@@ -10,6 +10,25 @@
 2. ios_webkit_debug_proxy should be running and listening on port 27753. So after installing you can start the proxy with the following command in terminal:
     * ios_webkit_debug_proxy -c <Connected device UDID>:27753 –d
 
+## Working with libimobiledevice
+Connect your iOS device and try running command `idevicename`.
+
+If you see following ERROR:
+```
+Users-Mac-mini:MobileManager user$ idevicename 
+ERROR: Could not connect to lockdownd, error code -21
+```
+
+There is a bug in libimobiledevice version 1.2.0_3, that is not working correctly with iOS version 12+. To fix this, you need to install a preview version of libimobiledevice:
+1. `brew unlink libimobiledevice`
+2. `brew install --HEAD libimobiledevice`
+if it fails due to missing packages, install each one and run command again:
+  * `brew install autoconf`
+  * `brew install automake`
+  * `brew install libtool`
+  * `brew install pkg-config`
+Try executing command `idevicename` again.
+
 ## Testing real applications
 It is necessary to follow these steps:
 1. http://toolsqa.com/mobile-automation/appium/deploy-application-to-real-ios-device/
