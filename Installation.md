@@ -6,18 +6,30 @@ For automation we need to have XCODE installed. Go to AppStore and install it fr
 _TIP: Xcode will be installing for some time (6GB download), during that time you can continue installing other tools_
 
 ## BREW
-
 For installation and updates of packages/apps use Homebrew (https://brew.sh/).
 
 ## Appium
 The best installation guide for installing Appium is here: http://appium.io/
 
-The easiest way is installation via `npm` by command `npm install -g appium`.
+The easiest way is installation via `npm`:
+1. `brew install npm`
+2. `npm install -g appium`
+
+You might be prompted to install Java JDK - install it.
+
+Try running `appium` in terminal. You should see following output:
+```
+Users-Mac-mini:~ user$ appium
+[Appium] Welcome to Appium v1.10.0
+[Appium] Appium REST http interface listener started on 0.0.0.0:4723
+
+```
 
 Next you need to install:
 `brew install ios-webkit-debug-proxy`
 
 Install iOS-Deploy (https://github.com/ios-control/ios-deploy):
+_For this XCODE with command line tools is required._
 `npm install -g ios-deploy`
 
 Install Carthage (https://github.com/Carthage/Carthage):
