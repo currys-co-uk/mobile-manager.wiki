@@ -50,6 +50,13 @@ The easiest way is to use homebrew - this will also provide automatic updates.
 
 1. `brew cask install android-platform-tools`
 2. `adb devices`
+```
+Users-Mac-mini:~ user$ adb devices
+List of devices attached
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+HJA4N5ZW	unauthorized
+```
 
 ## Libimobiledevice
 
@@ -57,7 +64,10 @@ https://github.com/libimobiledevice/libimobiledevice
 
 1. `brew install libimobiledevice`
 2. `idevice_id -l`
-
+```
+Users-Mac-mini:~ user$ idevice_id -l
+qwertyuiopasdfghjklzxcvbnm
+```
 If you have connected iPhone or iTab device, you will get its serial number.
 
 ## Terminal settings
