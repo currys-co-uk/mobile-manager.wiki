@@ -1,7 +1,7 @@
 # MAC OS X
 
 ## XCODE
-For automation we need to have XCODE installed. Go to AppStore and install it from there. Next launch it and install "Development console tools".
+For automation we need to have XCODE installed. Go to AppStore and install it from there. Next launch it and install "Development commandline tools".
 
 _TIP: Xcode will be installing for some time (6GB download), during that time you can continue installing other tools_
 
@@ -20,7 +20,7 @@ To setup and load certificate, we have to create a new Xcode project.
 
 ...If all went well, certificates are setup and you are good to go :)
 
-
+Download and install latest commandline tools from Apple development portal - https://developer.apple.com/download/more/?=for%20Xcode
 
 ## BREW
 For installation and updates of packages/apps use Homebrew (https://brew.sh/).
