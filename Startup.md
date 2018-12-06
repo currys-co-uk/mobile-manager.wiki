@@ -14,6 +14,8 @@ The following manual should work for every supported environment (Mac, Linux, an
 
         dotnet build
 
+x. **Don't forget to have installed Database according to your dbconfig.json** otherwise it won't start.
+
 5. Go to MobileManager/MobileManager folder and run the application via the command:
 
         dotnet run
