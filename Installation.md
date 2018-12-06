@@ -1,4 +1,12 @@
 # MAC OS X
+
+## XCODE
+For automation we need to have XCODE installed. Go to AppStore and install it from there. Next launch it and install "Development console tools".
+
+_TIP: Xcode will be installing for some time (6GB download), during that time you can continue installing other tools_
+
+## BREW
+
 For installation and updates of packages/apps use Homebrew (https://brew.sh/).
 
 ## Appium
