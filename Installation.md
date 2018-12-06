@@ -5,6 +5,23 @@ For automation we need to have XCODE installed. Go to AppStore and install it fr
 
 _TIP: Xcode will be installing for some time (6GB download), during that time you can continue installing other tools_
 
+After installing cmdline tools, we have to setup Developer account with certificate.
+1. Open Xcode preferences
+2. Select Accounts and create new account
+3. Click on Manage certificates and add new `iOS Development` certificate.
+4. Close preferences
+
+To setup and load certificate, we have to create a new Xcode project.
+1. Create new project - Single view app
+2. Name it, select Team (your account), set identifiers to something unique
+3. Set project location and create it. 
+4. Connect iPhone or iTab, or select virtual device (its the icon in the top bar next to test name).
+5. Click on play icon and build the project. 
+
+...If all went well, certificates are setup and you are good to go :)
+
+
+
 ## BREW
 For installation and updates of packages/apps use Homebrew (https://brew.sh/).
 
