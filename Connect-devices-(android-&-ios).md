@@ -37,6 +37,12 @@ It is necessary to follow these steps:
 1. http://toolsqa.com/mobile-automation/appium/deploy-application-to-real-ios-device/
 2. https://github.com/facebook/WebDriverAgent
 
+
+If you know what to do and you are repeting the steps, simply open project WebDriverAgent in Xcode:
+`/usr/local/lib/node_modules/appium/node_modules/appium-xcuitest-driver/WebDriverAgent`
+
+And in all projects select your Team and change the bundle identifier (delete facebook substring and use something unique).
+
 ## Common settings for iOS - **TODO**
 how to connect iphone/tab - with configuration, set not-lock display, certificates
 
