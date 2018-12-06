@@ -27,7 +27,10 @@ if it fails due to missing packages, install each one and run command again:
   * `brew install automake`
   * `brew install libtool`
   * `brew install pkg-config`
-Try executing command `idevicename` again.
+
+  * to fix `Requested 'libusbmuxd >= 1.1.0' but version of libusbmuxd is 1.0.10` do this: https://stackoverflow.com/a/52618387
+
+Try executing command `idevicename` again, should work now and display your device's name.
 
 ## Testing real applications
 It is necessary to follow these steps:
