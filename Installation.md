@@ -25,17 +25,24 @@ Users-Mac-mini:~ user$ appium
 
 ```
 
-Next you need to install:
+### ios-webkit-debug-proxy
+
 `brew install ios-webkit-debug-proxy`
 
-Install iOS-Deploy (https://github.com/ios-control/ios-deploy):
+### ios-deploy
+https://github.com/ios-control/ios-deploy
+
 _For this XCODE with command line tools is required._
+
 `npm install -g ios-deploy`
 
-Install Carthage (https://github.com/Carthage/Carthage):
+### Carthage
+https://github.com/Carthage/Carthage
+
 `npm install -g carthage`
 
 ### Enable Appium on Mac
+
 https://github.com/appium/appium-xcuitest-driver/blob/master/docs/real-device-config.md
 
 ## Adb
@@ -45,6 +52,7 @@ The easiest way is to use homebrew - this will also provide automatic updates.
 2. `adb devices`
 
 ## Libimobiledevice
+
 https://github.com/libimobiledevice/libimobiledevice
 
 1. `brew install libimobiledevice`
