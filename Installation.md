@@ -1,9 +1,11 @@
 # MAC OS X
 
 ## XCODE
-For automation we need to have XCODE installed. Go to AppStore and install it from there. Next launch it and install "Development commandline tools".
+For automation we need to have XCODE installed.
+Go to AppStore and install it from there.
+Next launch it and install "Development commandline tools".
 
-_TIP: Xcode will be installing for some time (6GB download), during that time you can continue installing other tools_
+_TIP: Xcode will be installing for some time (6GB download), during that time you can continue installing other tools._
 
 After installing cmdline tools, we have to setup Developer account with certificate.
 1. Open Xcode preferences

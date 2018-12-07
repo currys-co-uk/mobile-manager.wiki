@@ -38,7 +38,7 @@ It is necessary to follow these steps:
 2. https://github.com/facebook/WebDriverAgent
 
 
-If you know what to do and you are repeting the steps, simply open project WebDriverAgent in Xcode:
+If you know what to do and you are repeating the steps, simply open project WebDriverAgent in Xcode:
 `/usr/local/lib/node_modules/appium/node_modules/appium-xcuitest-driver/WebDriverAgent`
 
 And in all projects select your Team and change the bundle identifier (delete facebook substring and use something unique).
@@ -55,7 +55,7 @@ Now go back to the settings, you will see a new button called "Developer options
 2. Connect device
 To check if ADB is working properly, connect your Android device to your Ubuntu computer via USB cable. After that, type the following command in your Ubuntu terminal window.
 `adb devices`
-You will be prompted to allow USB debugging from Ubuntu computer like the screenshot below. Select OK.
+You will be prompted to allow USB debugging from Ubuntu computer like the screen-shot below. Select OK.
 
 Then run `adb devices` command again and your Android device will show up.
 ```
